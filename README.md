@@ -55,7 +55,7 @@ This project helped me understand the full data science workflow — from raw da
 
 ---
 
-## ⭐ Suppor
+## ⭐ Support
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
 
