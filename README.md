@@ -1,6 +1,19 @@
-# Titanic Survival Prediction 🚢
+<div align="center">
 
-Predicting whether a passenger survived the Titanic disaster using machine learning, based on features like age, gender, ticket class, and fare.
+# 🚢 Titanic Survival Prediction
+
+### Machine Learning Project | Data Science Portfolio
+
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Status](https://img.shields.io/badge/Status-Complete-success?style=flat-square)](https://github.com/simranbhasin310/Titanic-survival-prediction)
+
+*Using machine learning to predict passenger survival through data analysis, feature engineering, and model comparison.*
+
+</div>
+
+---
 
 ## Overview
 
