@@ -66,16 +66,17 @@ This project helped me understand the full data science workflow — from raw da
 
 ## 👩‍💻 Author
 
+<div align="center">
+
 **Simran Bhasin**
+
+Data Analyst | Data Science & Machine Learning
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/simranbhasin310/) [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/simranbhasin310) [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-gold?style=for-the-badge)](https://simranbhasin310.github.io/)
 
+</div>
+
 ---
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-## 📜 License
-
-This project is created for educational and portfolio purposes.
+** If you found this project helpful, please consider giving it a ⭐ on GitHub. Your support is appreciated! **
+** This project is developed for educational and portfolio purposes. **
