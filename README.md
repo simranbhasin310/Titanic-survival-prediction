@@ -28,9 +28,17 @@ The classic [Titanic dataset](https://www.kaggle.com/c/titanic) containing passe
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib
 
-## Results
+## Model Performance
 
-Random Forest performed the best among the three models. See the notebook for detailed accuracy comparisons and visualizations.
+| Machine Learning Model | Accuracy |
+|---|---:|
+| Logistic Regression | 81.01% |
+| Decision Tree | 78.21% |
+| Random Forest | 82.12% |
+
+**Best Performing Model:** Random Forest Classifier (82.12%)
+
+Random Forest achieved the highest accuracy among the three models.
 
 ## What I Learned
 
@@ -47,7 +55,7 @@ This project helped me understand the full data science workflow — from raw da
 
 ---
 
-## ⭐ Support
+## ⭐ Suppor
 
 If you found this project useful, consider giving it a ⭐ on GitHub.
 
