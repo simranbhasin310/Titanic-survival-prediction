@@ -68,10 +68,12 @@ This project helped me understand the full data science workflow — from raw da
 
 **Simran Bhasin**
 
-🌐 Portfolio: https://simranbhasin310.github.io/  
-💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310  
-🐙 GitHub: https://github.com/simranbhasin310  
-📧 Email: simranbhasin310@gmail.com
+Data Analyst | Data Science & Machine Learning
+
+- 💼 [LinkedIn](https://linkedin.com/in/simranbhasin310/)
+- 🐙 [GitHub](https://github.com/simranbhasin310)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-gold?style=for-the-badge)](https://simranbhasin310.github.io/)
 
 ---
 
