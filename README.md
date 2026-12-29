@@ -79,8 +79,10 @@ Data Analyst | Data Science & Machine Learning
 ---
 <div align="center">
 
-*If you found this project helpful, please consider giving it a star on GitHub. Your support is appreciated!*
+*Thank you for exploring this project!*
 
-⭐ *This project is developed for educational and portfolio purposes.*
+⭐ If you found this project valuable, consider giving the repository a star.
+
+*Developed as part of my learning journey in Data Science & Analytics.*
 
 </div>
