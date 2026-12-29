@@ -39,7 +39,12 @@ The classic [Titanic dataset](https://www.kaggle.com/c/titanic) containing passe
 
 ## Tools & Libraries
 
-Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib
+- **Programming Language:** Python
+- **Data Analysis:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Machine Learning:** Scikit-learn
+- **Model Saving:** Joblib
+- **Environment:** Jupyter Notebook
 
 ## Model Performance
 
